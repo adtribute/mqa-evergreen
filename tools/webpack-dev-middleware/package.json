@@ -1,0 +1,10 @@
+{
+  "name": "@maestroqa/webpack-dev-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "webpack-dev-middleware-v7": "npm:webpack-dev-middleware@7.4.6",
+    "memfs": "^4.43.1"
+  }
+}
