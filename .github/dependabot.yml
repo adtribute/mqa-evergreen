@@ -14,6 +14,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 0
     groups:
       library-babel-tooling:
@@ -26,6 +28,8 @@ updates:
     directory: /codemods
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 0
     groups:
       codemods-babel:
